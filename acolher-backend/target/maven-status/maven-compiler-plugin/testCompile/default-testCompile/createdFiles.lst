@@ -1,0 +1,8 @@
+br\com\consultorio\common\util\CpfUtilsTest.class
+br\com\consultorio\api\PostgresContainerConfig.class
+br\com\consultorio\paciente\PacienteServiceTest.class
+br\com\consultorio\common\util\IdadeUtilsTest.class
+br\com\consultorio\common\util\TelefoneUtilsTest.class
+br\com\consultorio\api\QuestionarioControllerIT.class
+br\com\consultorio\api\AuthControllerIT.class
+br\com\consultorio\api\PacienteControllerIT.class
